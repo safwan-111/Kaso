@@ -1,0 +1,6 @@
+{
+  "name": "KASO - Bilingual Voice Money Assistant",
+  "description": "Bilingual smart money assistant and expense tracker for Malayalam and English with voice command recognition, Gemini AI intelligence, and personal finance management.",
+  "requestFramePermissions": ["android.permission.RECORD_AUDIO"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
